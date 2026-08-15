@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08080a" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var theme =
+            saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+          if (theme === "light") {
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <title>Ayush Sharma — Founder, Developer & Cybersecurity Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of Ayush Sharma — founder, developer and cybersecurity enthusiast building products and exploring technology."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ayush Sharma — Founder, Developer & Cybersecurity Enthusiast" />
+    <meta
+      property="og:description"
+      content="Portfolio of Ayush Sharma — founder, developer and cybersecurity enthusiast building products and exploring technology."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ayush Sharma — Founder, Developer & Cybersecurity Enthusiast" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Ayush Sharma — founder, developer and cybersecurity enthusiast building products and exploring technology."
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
