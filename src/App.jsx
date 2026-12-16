@@ -1,11 +1,11 @@
 import profileImage from "./assets/profile.png";
-import { ArrowUpRight, Github, Linkedin, Instagram, Mail, ExternalLink, ShieldCheck, Code2, Rocket, Award, BookOpen, Globe, Menu, X, FileBadge } from "lucide-react";
+import { ArrowUpRight, Mail, ExternalLink, ShieldCheck, Code2, Rocket, Award, BookOpen, Globe, Menu, X, FileBadge } from "lucide-react";
 import { useState } from "react";
 
 const socials = [
-  { label: "GitHub", href: "https://github.com/h4ckerstark1", Icon: Github },
-  { label: "LinkedIn", href: "https://linkedin.com/in/ayush-sharma-hackerstark1-5b4216360", Icon: Linkedin },
-  { label: "Instagram", href: "https://www.instagram.com/hackerstark1/", Icon: Instagram },
+  { label: "GitHub", href: "https://github.com/h4ckerstark1", Icon: Code2 },
+  { label: "LinkedIn", href: "https://linkedin.com/in/ayush-sharma-hackerstark1-5b4216360", Icon: Globe },
+  { label: "Instagram", href: "https://www.instagram.com/hackerstark1/", Icon: ExternalLink },
   { label: "X", href: "https://x.com/h4ckerstark1", Icon: ExternalLink },
   { label: "Medium", href: "https://medium.com/@h4ckerstark1", Icon: BookOpen },
 ];
